@@ -26,11 +26,14 @@ Keep `config/config.php` private. It is excluded by `.gitignore`; commit only th
 ## Public deployment checklist
 
 - Use a PHP 8+ host with PDO MySQL enabled and a MySQL/MariaDB database.
-- Upload application files; create a database and import `database/database.sql`.
+- Upload the project files and folders to the host's web root. The included Apache `.htaccess` selects `index.php` first, disables directory listings, and blocks web access to `config/`, `database/`, and dotfiles. Keep the host's Apache rewrite and access-control rules enabled.
+- Create a database and database user in the hosting control panel, then import `database/database.sql` using the host's phpMyAdmin or database tool.
 - Copy `config/config.example.php` to a private `config/config.php` on the server and enter host-provided database credentials.
 - Update hard-coded `/HelpMe_UGET/` links in PHP files if the app is installed at the domain root or another path.
-- Use HTTPS and replace shared role passwords with individual accounts before inviting real users. Shared passkeys are not suitable for public production because anyone with a passkey can use the shared role identity.
+- Enable HTTPS in the hosting panel. Configure new role credentials privately on the server; the example config uses placeholders and must not be used unchanged.
 - Test registration, login, authorization, question/answer workflows, administration, and mobile layouts on the hosting server before launch.
+
+GitHub stores the source code only. These files prepare an Apache/PHP host for the app but do not provision hosting, a domain, or a MySQL database. A host-specific deployment still needs its own database credentials in the private `config/config.php` file.
 
 ## Main routes
 
