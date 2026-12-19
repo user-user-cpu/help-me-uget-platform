@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Questions | HELP ME UGET</title>
+    <link rel="icon" href="logo-uget.jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="questions">
+    <div id="site-header"></div>
+    <main class="container page-main">
+      <div class="page-title">
+        <span class="eyebrow">STUDENT SUPPORT</span>
+        <h1>Questions & answers</h1>
+        <p>
+          Ask the community, explore previous questions and find useful answers.
+        </p>
+      </div>
+      <section class="panel ask-panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Ask a question</h2>
+            <p class="muted">
+              You need a student account to submit a question.
+            </p>
+          </div>
+          <span class="pill">Student space</span>
+        </div>
+        <form id="question-form" class="stack">
+          <label for="question-title">Question title</label
+          ><input
+            id="question-title"
+            maxlength="120"
+            required
+            placeholder="Write a clear title"
+          />
+          <label for="question-body">Details</label
+          ><textarea
+            id="question-body"
+            rows="4"
+            maxlength="2000"
+            required
+            placeholder="Explain what you need help with..."
+          ></textarea>
+          <label class="checkline"
+            ><input id="question-anon" type="checkbox" checked /> Publish
+            anonymously (your identity is hidden from public visitors)</label
+          >
+          <button class="btn" type="submit">Publish question</button>
+          <p id="question-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+      <div class="toolbar">
+        <input
+          id="question-search"
+          placeholder="Search questions..."
+          aria-label="Search questions"
+        /><select id="question-filter" aria-label="Filter questions">
+          <option value="all">All questions</option>
+          <option value="answered">Answered</option>
+          <option value="pending">Waiting for an answer</option>
+        </select>
+      </div>
+      <div id="questions-list" class="question-list"></div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>News | HELP ME UGET</title>
+    <link rel="icon" href="logo-uget.jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="news">
+    <div id="site-header"></div>
+    <main class="container page-main">
+      <div class="page-title">
+        <span class="eyebrow">KEEP UP TO DATE</span>
+        <h1>News & announcements</h1>
+        <p>Updates, activities and information from the UGET community.</p>
+      </div>
+      <section id="news-publisher" class="panel hidden">
+        <h2>Publish news</h2>
+        <form id="news-form" class="stack">
+          <label for="news-title">Title</label
+          ><input id="news-title" maxlength="140" required /><label
+            for="news-body"
+            >Announcement</label
+          ><textarea
+            id="news-body"
+            rows="4"
+            maxlength="4000"
+            required
+          ></textarea
+          ><label for="news-image">Image URL (optional)</label
+          ><input id="news-image" type="url" placeholder="https://..." /><button
+            class="btn"
+            type="submit"
+          >
+            Publish announcement
+          </button>
+          <p id="news-message" class="form-message"></p>
+        </form>
+      </section>
+      <div id="news-list" class="news-grid news-grid-large"></div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

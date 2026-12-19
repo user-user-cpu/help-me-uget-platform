@@ -1,0 +1,14 @@
+# Local secrets and machine-specific configuration
+/config/config.php
+/.env
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Runtime logs and uploaded content
+*.log
+/uploads/*
+!/uploads/.gitkeep

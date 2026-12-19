@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Account | HELP ME UGET</title>
+    <link rel="icon" href="logo-uget.jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="login">
+    <div id="site-header"></div>
+    <main class="container auth-main">
+      <div class="auth-intro">
+        <img src="logo-uget.jpeg" alt="UGET logo" /><span class="eyebrow"
+          >WELCOME TO THE COMMUNITY</span
+        >
+        <h1>Your student space starts here.</h1>
+        <p>
+          Create a student account or sign in. UGET members have a separate
+          access option.
+        </p>
+      </div>
+      <div class="auth-card">
+        <div class="tabs">
+          <button class="tab active" data-tab="student" type="button">
+            Student</button
+          ><button class="tab" data-tab="member" type="button">
+            UGET member
+          </button>
+        </div>
+        <div id="student-auth">
+          <div class="auth-switch">
+            <button
+              class="text-tab active"
+              data-auth-mode="register"
+              type="button"
+            >
+              Create account</button
+            ><button class="text-tab" data-auth-mode="login" type="button">
+              Sign in
+            </button>
+          </div>
+          <form id="student-register" class="stack">
+            <label for="reg-name">Full name</label
+            ><input id="reg-name" maxlength="70" required /><label
+              for="reg-email"
+              >Email</label
+            ><input id="reg-email" type="email" required /><label
+              for="reg-password"
+              >Password (at least 6 characters)</label
+            ><input
+              id="reg-password"
+              type="password"
+              minlength="6"
+              required
+            /><button class="btn" type="submit">Create student account</button>
+            <p id="register-message" class="form-message"></p>
+          </form>
+          <form id="student-login" class="stack hidden">
+            <label for="login-email">Email</label
+            ><input id="login-email" type="email" required /><label
+              for="login-password"
+              >Password</label
+            ><input id="login-password" type="password" required /><button
+              class="btn"
+              type="submit"
+            >
+              Sign in
+            </button>
+            <p id="login-message" class="form-message"></p>
+          </form>
+        </div>
+        <div id="member-auth" class="hidden">
+          <p class="muted">UGET member access for this local demonstration.</p>
+          <form id="member-login" class="stack">
+            <label for="member-name">Member name</label
+            ><input id="member-name" required maxlength="70" /><label
+              for="member-dept"
+              >Department</label
+            ><select id="member-dept">
+              <option>GP</option>
+              <option>TI</option>
+              <option>GM</option>
+              <option>GE</option>
+              <option>COMMERCE</option></select
+            ><label for="member-key">Member access key</label
+            ><input id="member-key" type="password" required /><button
+              class="btn"
+              type="submit"
+            >
+              Enter member space
+            </button>
+            <p id="member-message" class="form-message"></p>
+          </form>
+          <p class="tiny-note">
+            For this prototype, the member key is checked in browser code. Do
+            not use this setup for confidential or real member access.
+          </p>
+        </div>
+        <div id="signed-in-panel" class="hidden">
+          <h2 id="signed-in-title">You are signed in</h2>
+          <p id="signed-in-info" class="muted"></p>
+          <button id="logout-button" class="btn btn-outline" type="button">
+            Sign out
+          </button>
+        </div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

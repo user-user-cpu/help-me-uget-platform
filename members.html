@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Members | HELP ME UGET</title>
+    <link rel="icon" href="logo-uget.jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="members">
+    <div id="site-header"></div>
+    <main class="container page-main">
+      <div class="page-title">
+        <span class="eyebrow">OUR COMMUNITY</span>
+        <h1>Meet the members</h1>
+        <p>Discover the people contributing to student life and support.</p>
+      </div>
+      <section class="panel profile-panel">
+        <div class="panel-heading">
+          <div>
+            <h2>My member profile</h2>
+            <p class="muted">Available to signed-in UGET members.</p>
+          </div>
+        </div>
+        <form id="profile-form" class="profile-form hidden">
+          <div class="profile-fields">
+            <div>
+              <label for="profile-name">Display name</label
+              ><input id="profile-name" maxlength="70" required />
+            </div>
+            <div>
+              <label for="profile-dept">Department</label
+              ><select id="profile-dept">
+                <option>GP</option>
+                <option>TI</option>
+                <option>GM</option>
+                <option>GE</option>
+                <option>COMMERCE</option>
+              </select>
+            </div>
+            <div>
+              <label for="profile-photo">Photo URL</label
+              ><input id="profile-photo" type="url" placeholder="https://..." />
+            </div>
+            <div>
+              <label for="profile-contact">Contact (optional)</label
+              ><input
+                id="profile-contact"
+                maxlength="120"
+                placeholder="Email or public contact"
+              />
+            </div>
+          </div>
+          <button class="btn" type="submit">Save profile</button>
+          <p id="profile-message" class="form-message"></p>
+        </form>
+        <p id="profile-login-note" class="muted">
+          Log in with a UGET member account to edit your profile.
+        </p>
+      </section>
+      <div class="toolbar">
+        <input
+          id="member-search"
+          placeholder="Search members..."
+          aria-label="Search members"
+        /><select id="member-filter" aria-label="Filter by department">
+          <option value="all">All departments</option>
+          <option>GP</option>
+          <option>TI</option>
+          <option>GM</option>
+          <option>GE</option>
+          <option>COMMERCE</option>
+        </select>
+      </div>
+      <div id="members-list" class="member-grid"></div>
+      <section id="manager-panel" class="panel hidden">
+        <h2>Management – member directory</h2>
+        <p class="muted">
+          Managers can correct a member's display name or department. Changes
+          are local to this browser demo.
+        </p>
+        <div id="manager-list" class="manager-list"></div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
